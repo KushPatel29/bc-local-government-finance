@@ -2,7 +2,7 @@
   "publisher": "Province of British Columbia, Ministry of Municipal Affairs",
   "page": "https://www2.gov.bc.ca/gov/content/governments/local-governments/facts-framework/statistics/statistics",
   "licence": "Open Government Licence - British Columbia",
-  "retrieved_utc": "2026-09-23T23:38:34Z",
+  "retrieved_utc": "2026-12-04T06:48:03Z",
   "years": [
     2019,
     2024
@@ -550,8 +550,8 @@
       "schedule": "701",
       "year": 2024,
       "url": "https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/local-governments/finance/local-government-statistics/schedule701_2024.xlsx",
-      "bytes": 32177,
-      "sha256": "375486405ed1f35137fc9b7ca3f0ee727c79408108e1cae07381edb9c2f99999"
+      "bytes": 32292,
+      "sha256": "03f91614477ad03e64cf91ca980491982b00cb396d179eef2f3f36f70a6f1ab5"
     },
     {
       "file": "schedule702_2019.xls",
@@ -598,8 +598,8 @@
       "schedule": "702",
       "year": 2024,
       "url": "https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/local-governments/finance/local-government-statistics/schedule702_2024.xlsx",
-      "bytes": 101676,
-      "sha256": "29ee8162cb4eb130ca83d404af021710e851c6c5e56d611d1f29c723982a770d"
+      "bytes": 102876,
+      "sha256": "f14b71b3d955b1f73d1851c03fe6fa9ecb1b208c521eb2ab72680702764806c8"
     },
     {
       "file": "schedule703_2019.xls",
@@ -646,8 +646,8 @@
       "schedule": "703",
       "year": 2024,
       "url": "https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/local-governments/finance/local-government-statistics/schedule703_2024.xlsx",
-      "bytes": 32108,
-      "sha256": "3b0bac8a35609bd300b47c165b05809a54ac8056140a6c0f32a318483b8a7ddf"
+      "bytes": 32087,
+      "sha256": "7342439d2725b3cceffbe18f6b7a43323c8a6fcb804de54d588555f086b241c7"
     },
     {
       "file": "schedule704_2019.xls",
@@ -694,8 +694,8 @@
       "schedule": "704",
       "year": 2024,
       "url": "https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/local-governments/finance/local-government-statistics/schedule704_2024.xlsx",
-      "bytes": 32047,
-      "sha256": "9d593830de22e04a3c30cffc3a4176f34daf31b7d5b7535201ca90bbcaf45367"
+      "bytes": 32105,
+      "sha256": "bfb01016ea6c62c262ec6b1a90915287cf4d7bdfcd835a58d1d3564cb8b3d80a"
     },
     {
       "file": "schedule707_2019.xls",
@@ -742,8 +742,8 @@
       "schedule": "707",
       "year": 2024,
       "url": "https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/local-governments/finance/local-government-statistics/schedule707_2024.xlsx",
-      "bytes": 153254,
-      "sha256": "929089866c5c421bf6836f789a14c92ff7fed468b78f1d3aa6ff077f5396e768"
+      "bytes": 153527,
+      "sha256": "da9e4eb1f3a3dc6bd71aa742358370904c93708b2854dafd28a89fa283dea387"
     }
   ]
 }
